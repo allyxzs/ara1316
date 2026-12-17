@@ -1,0 +1,125 @@
+{
+  "items": [
+    {
+      "title": "A chegada à cidade",
+      "year": 1968,
+      "place": "Porto Azul",
+      "people": [
+        "Lina",
+        "Tomás"
+      ],
+      "themes": [
+        "migration",
+        "work"
+      ],
+      "emotion": 9,
+      "summary": "Lina e Tomás descem do trem com duas malas, um mapa dobrado e o endereço de uma pensão perto do porto, decididos a ficar."
+    },
+    {
+      "title": "O primeiro emprego",
+      "year": 1971,
+      "place": "Porto Azul",
+      "people": [
+        "Tomás"
+      ],
+      "themes": [
+        "work"
+      ],
+      "emotion": 6,
+      "summary": "Tomás entra na oficina do porto e guarda o primeiro holerite dentro do caderno de capa dura."
+    },
+    {
+      "title": "A casa do quintal",
+      "year": 1976,
+      "place": "Bairro das Flores",
+      "people": [
+        "Lina",
+        "Tomás",
+        "Rita"
+      ],
+      "themes": [
+        "house",
+        "family"
+      ],
+      "emotion": 8,
+      "summary": "A família compra a casa do quintal grande, planta uma mangueira e fotografa a primeira refeição na varanda."
+    },
+    {
+      "title": "O quintal das festas",
+      "year": 1984,
+      "place": "Bairro das Flores",
+      "people": [
+        "Lina",
+        "Rita",
+        "Paulo"
+      ],
+      "themes": [
+        "family",
+        "celebration"
+      ],
+      "emotion": 10,
+      "summary": "Aniversários, casamentos e domingos de rede fazem do quintal o coração da família por uma década inteira."
+    },
+    {
+      "title": "Cartas de longe",
+      "year": 1992,
+      "place": "Serra Alta",
+      "people": [
+        "Rita",
+        "Lina"
+      ],
+      "themes": [
+        "migration",
+        "letters"
+      ],
+      "emotion": 7,
+      "summary": "Rita muda para a serra e troca cartas semanais com a mãe, contando do frio, do trabalho e da saudade."
+    },
+    {
+      "title": "A oficina vira escola",
+      "year": 2001,
+      "place": "Porto Azul",
+      "people": [
+        "Tomás",
+        "Paulo"
+      ],
+      "themes": [
+        "work",
+        "teaching"
+      ],
+      "emotion": 8,
+      "summary": "Aposentado, Tomás ensina marcenaria a jovens do bairro na mesma oficina onde começou."
+    },
+    {
+      "title": "O álbum da mangueira",
+      "year": 2009,
+      "place": "Bairro das Flores",
+      "people": [
+        "Rita",
+        "Paulo",
+        "Lina"
+      ],
+      "themes": [
+        "family",
+        "memory"
+      ],
+      "emotion": 9,
+      "summary": "Os netos montam um álbum com fotos tiradas sob a mangueira em cada década da casa."
+    },
+    {
+      "title": "Cartas de volta",
+      "year": 2013,
+      "place": "Bairro das Flores",
+      "people": [
+        "Rita",
+        "Lina"
+      ],
+      "themes": [
+        "letters",
+        "memory"
+      ],
+      "emotion": 9,
+      "summary": "Rita relê as cartas antigas com a mãe e grava as histórias que faltavam entre uma carta e outra."
+    }
+  ]
+}
